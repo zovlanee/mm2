@@ -1,1 +1,10 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/tTRJMslQcY/0", true))()
+local function snowfarm()
+
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/UU5hK5URow/0", true))()
+end
+local function farm()
+    loadstring(game:HttpGet("https://pastefy.app/TSM0akWg/raw"))()
+end
+
+task.spawn(snowcoins)
+task.spawn(farm)
